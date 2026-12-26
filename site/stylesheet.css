@@ -192,3 +192,40 @@ span.highlight {
   display: inline-block;
   border-radius: 10px;
 }
+
+.intro-text {
+  padding: 2.5%;
+  width: 63%;
+  vertical-align: middle;
+}
+
+.intro-photo {
+  padding: 2.5%;
+  width: 37%;
+  max-width: 37%;
+}
+
+/* On narrow screens, stack the photo above the name */
+@media (max-width: 600px) {
+  .intro {
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+  }
+
+  .intro-text {
+    box-sizing: border-box;
+    width: 100%;
+  }
+
+  .intro-photo {
+    box-sizing: border-box;
+    width: 200px;
+    max-width: 60%;
+    padding-bottom: 0;
+  }
+
+  .intro .name {
+    padding-top: 0;
+  }
+}
