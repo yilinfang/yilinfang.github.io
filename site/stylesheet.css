@@ -195,14 +195,14 @@ span.highlight {
 
 .intro-text {
   padding: 2.5%;
-  width: 63%;
+  width: 65.5%;
   vertical-align: middle;
 }
 
 .intro-photo {
-  padding: 2.5%;
-  width: 37%;
-  max-width: 37%;
+  padding: 2.5% 2.5% 2.5% 0;
+  width: 34.5%;
+  max-width: 34.5%;
 }
 
 /* On narrow screens, stack the photo above the name */
@@ -222,7 +222,7 @@ span.highlight {
     box-sizing: border-box;
     width: 200px;
     max-width: 60%;
-    padding-bottom: 0;
+    padding: 2.5% 2.5% 0;
   }
 
   .intro .name {
